@@ -1,0 +1,5 @@
+npm install
+npm install react-hook-form
+npm install -D shadcn@3.3.0
+npm install react-router-dom@6.30.1
+npm install tailwindcss @tailwindcss/vite
